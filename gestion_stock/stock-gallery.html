@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Parking Intelligent - Galerie</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+    font-family: Arial;
+    background:#111;
+    color:white;
+    text-align:center;
+    margin:0;
+}
+
+h1{
+    margin-top:40px;
+}
+
+.slider{
+    width:70%;
+    margin:auto;
+    margin-top:40px;
+    position:relative;
+}
+
+.slider img{
+    width:500px;
+    max-width:100%;
+    height:auto;
+    border-radius:10px;
+}
+
+/* boutons navigation */
+
+.prev-icon,
+.next-icon{
+    position:fixed;
+    top:50%;
+    transform:translateY(-50%);
+    font-size:25px;
+    color:white;
+    background:#333;
+    padding:15px;
+    border-radius:50%;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.prev-icon{
+    left:20px;
+}
+
+.next-icon{
+    right:20px;
+}
+
+.prev-icon:hover,
+.next-icon:hover{
+    background:#555;
+    transform:translateY(-50%) scale(1.1);
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Système de gestion des stocks et des commandes</h1>
+
+<div class="slider">
+<img id="slide" src="Image/DASHBOARD.png">
+</div>
+
+<!-- navigation -->
+
+<i class="fas fa-arrow-left prev-icon" onclick="prev()"></i>
+<i class="fas fa-arrow-right next-icon" onclick="next()"></i>
+
+<script>
+
+let images = [
+"Image/DASHBOARD.png",
+"Image/login.png",
+"Image/inscreption.png",
+"Image/Ajouter Client.png",
+"Image/Liste CLIENTS.png",
+"Image/AJOUTER commande.png",
+"Image/liste commande.png",
+"Image/Facture.png",
+"Image/Imprimer.png",
+"Image/Diagramme de classes PRIN.png",
+"Image/diagramme de séquence prin.png"
+];
+
+let index = 0;
+
+function next(){
+index++;
+if(index >= images.length){
+index = 0;
+}
+document.getElementById("slide").src = images[index];
+}
+
+function prev(){
+index--;
+if(index < 0){
+index = images.length - 1;
+}
+document.getElementById("slide").src = images[index];
+}
+
+</script>
+
+</body>
+</html>
