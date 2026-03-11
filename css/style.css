@@ -1,4 +1,4 @@
-/* Reset et variables */
+
 * {
   margin: 0;
   padding: 0;
@@ -948,4 +948,165 @@ html {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--secondary-color);
+}
+
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+/* Images responsive */
+
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+
+
+/* ============================= */
+/* TABLETTE */
+/* ============================= */
+
+@media (max-width:1024px){
+
+.hero-container{
+grid-template-columns:1fr;
+text-align:center;
+gap:40px;
+}
+
+.profile-photo{
+width:220px;
+height:220px;
+}
+
+.skills-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.projects-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+.contact-content{
+grid-template-columns:1fr;
+gap:40px;
+}
+
+.image img{
+width:300px;
+margin:auto;
+}
+
+}
+
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+
+@media (max-width:768px){
+
+.hero{
+padding-top:80px;
+height:auto;
+}
+
+.hero-title{
+font-size:2rem;
+}
+
+.hero-subtitle{
+font-size:1.2rem;
+}
+
+.hero-description{
+font-size:0.95rem;
+}
+
+.profile-photo{
+width:180px;
+height:180px;
+}
+
+.hero-buttons{
+flex-direction:column;
+align-items:center;
+}
+
+.btn{
+width:200px;
+text-align:center;
+}
+
+.skills-grid{
+grid-template-columns:1fr;
+}
+
+.projects-grid{
+grid-template-columns:1fr;
+}
+
+.project-card{
+max-width:400px;
+margin:auto;
+}
+
+.contact-content{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.contact-item{
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+/* SUPPRIMER IMAGE CONTACT SUR TELEPHONE */
+
+.image{
+display:none;
+}
+
+}
+
+
+/* ============================= */
+/* PETITS TELEPHONES */
+/* ============================= */
+
+@media (max-width:480px){
+
+.container{
+padding:0 15px;
+}
+
+.hero-title{
+font-size:1.6rem;
+}
+
+.hero-subtitle{
+font-size:1rem;
+}
+
+.section-title{
+font-size:1.6rem;
+}
+
+.profile-photo{
+width:150px;
+height:150px;
+}
+
+.nav-logo a{
+font-size:1.2rem;
+}
+
+.nav-link{
+font-size:0.95rem;
+}
+
 }
